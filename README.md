@@ -78,7 +78,7 @@ This project implements a complete LLMOps pipeline that takes an open-source LLM
 ```
 
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---|---|
