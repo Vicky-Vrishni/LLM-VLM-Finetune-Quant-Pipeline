@@ -3,7 +3,7 @@ services:
 
   # FastAPI server
   api:
-    build:
+    build: 
       context: ..
       dockerfile: docker/Dockerfile
     container_name: llm-vlm-api
