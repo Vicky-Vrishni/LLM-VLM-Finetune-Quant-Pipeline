@@ -79,7 +79,7 @@ def format_vlm_conversation(example: Dict[str, Any], config: Dict[str, Any]) -> 
     images = example.get(config["image_field"], [])
     texts = example.get(config["conversation_field"], [])
 
-    # Pehli image aur pehla conversation turn use karte hain (simplicity ke liye)
+  
     image = images[0] if images else None
     first_turn = texts[0] if texts else {"user": "", "assistant": ""}
 
