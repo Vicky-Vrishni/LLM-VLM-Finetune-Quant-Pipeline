@@ -61,7 +61,6 @@ def load_llm_dataset(config: Dict[str, Any], tokenizer: AutoTokenizer) -> Tuple[
         desc="Formatting and tokenizing LLM dataset",
     )
 
-    # Train/val split
     val_ratio = config.get("val_split_ratio", 0.05)
     split_dataset = processed_dataset.train_test_split(test_size=val_ratio, seed=42)
 
