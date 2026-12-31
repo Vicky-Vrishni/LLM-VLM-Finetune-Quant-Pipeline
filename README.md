@@ -6,7 +6,7 @@ A production-grade pipeline for fine-tuning and quantizing open-source Large Lan
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.1+-red.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
----
+--------------------------------------------------------------------
 
 ## Table of Contents 
 
